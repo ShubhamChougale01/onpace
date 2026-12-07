@@ -1,0 +1,15 @@
+# 06 Auth, Customer Login & Tracking — Tasks
+- [x] Models + migration: user, shipment, shipment_event
+- [x] Password hashing and JWT helpers
+- [x] Seed admin (from env) and demo customer
+- [x] Seed 2–3 shipments with timelines (in transit, delivered, exception)
+- [x] `POST /auth/login`, `GET /auth/me`
+- [x] `GET /tracking/{tracking_no}` (public)
+- [x] `GET /me/shipments` (auth)
+- [x] Role dependency (`require_role`)
+- [x] `/customer-login/` page and auth context
+- [x] `/track-your-order/` page with timeline component
+- [x] `/my-account/` shipments view
+- [x] "Demo data" banner component
+- [x] `ProtectedRoute` helper
+- [x] pytest: login success/failure, token expiry, unknown tracking number, role check

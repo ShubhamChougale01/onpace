@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Courier / Delivery Driver",
+    "location": "Oakville, ON",
+    "type": "Full-time",
+    "description": "Courier / Delivery Driver at onpace (Oakville, ON). Join a team that moves parcels on pace — full details provided on application.",
+    "apply_email": "careers@onpace.example",
+    "is_open": true
+  },
+  {
+    "title": "Dispatcher",
+    "location": "Mississauga, ON",
+    "type": "Full-time",
+    "description": "Dispatcher at onpace (Mississauga, ON). Join a team that moves parcels on pace — full details provided on application.",
+    "apply_email": "careers@onpace.example",
+    "is_open": true
+  },
+  {
+    "title": "Warehouse Associate",
+    "location": "Cambridge, ON",
+    "type": "Part-time",
+    "description": "Warehouse Associate at onpace (Cambridge, ON). Join a team that moves parcels on pace — full details provided on application.",
+    "apply_email": "careers@onpace.example",
+    "is_open": true
+  }
+]

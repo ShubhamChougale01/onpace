@@ -1,0 +1,12 @@
+# 09 Policies, Legal & Utility Pages — Tasks
+- [x] `PolicyPage` layout (TOC, anchored headings, print CSS)
+- [x] `/faqs/` with 11+ items and `FAQPage` JSON-LD
+- [x] `/corporate-responsibility/` with supplier diversity, ethics, code of conduct
+- [x] Generate placeholder PDFs and download buttons
+- [x] `/data-security/` (15 sections)
+- [x] `/multi-year-accessibility-plan-policy/` (all sections)
+- [x] `/privacy-policy/` and `/terms-condition/` marked "demo"
+- [x] `/cart/`, `/checkout/` demo shells
+- [x] `/my-account/` coordinated with Module 06
+- [x] 404 page with helpful links
+- [x] Seed all policy bodies (original wording)

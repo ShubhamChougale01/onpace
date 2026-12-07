@@ -1,0 +1,65 @@
+/* onpace design tokens — brand A "Midnight Route". Switching brand = edit this file only. */
+:root {
+  --brand-base: #0b1f3a;
+  --color-bg: #f7f9fc;
+  --color-surface: #ffffff;
+  --color-surface-2: #eaf0f9;
+  --color-text: #0b1f3a;
+  --color-muted: #4a5b73;
+  --color-primary: #1659d6;
+  --color-on-primary: #ffffff;
+  --color-accent: #ff6b1a;
+  --color-on-accent: #0b1f3a;
+  --color-link: #1659d6;
+  --color-border: #75869e;
+  --color-border-soft: #d5dde9;
+  --color-danger: #b3261e;
+  --color-success: #17692f;
+  --glass-bg: rgb(255 255 255 / 0.62);
+  --glass-border: rgb(255 255 255 / 0.7);
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 8px 30px rgb(11 31 58 / 0.08);
+  --shadow-lift: 0 16px 44px rgb(11 31 58 / 0.14);
+  --focus-ring: #1d6bff;
+  /* type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: clamp(2.5rem, 5vw, 3.75rem);
+  /* spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+}
+
+[data-theme='dark'] {
+  --color-bg: #07142a;
+  --color-surface: #0e2240;
+  --color-surface-2: #14305a;
+  --color-text: #eaf0fa;
+  --color-muted: #a8b6cc;
+  --color-primary: #6aa0ff;
+  --color-on-primary: #07142a;
+  --color-accent: #ff8a47;
+  --color-on-accent: #07142a;
+  --color-link: #8db6ff;
+  --color-border: #6c82a3;
+  --color-border-soft: #274269;
+  --color-danger: #ff8f87;
+  --color-success: #6fd48a;
+  --glass-bg: rgb(14 34 64 / 0.6);
+  --glass-border: rgb(255 255 255 / 0.12);
+  --shadow-soft: 0 8px 30px rgb(0 0 0 / 0.35);
+  --shadow-lift: 0 16px 44px rgb(0 0 0 / 0.5);
+  --focus-ring: #9cc0ff;
+}

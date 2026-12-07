@@ -1,0 +1,636 @@
+{
+  "contact": {
+    "name": "onpace",
+    "tagline": "Simplify your logistics — Partner with us for reliable logistics solutions!",
+    "phone": "+1-905-555-0142",
+    "phoneHref": "tel:+19055550142",
+    "hr": "289-555-0143",
+    "payroll": "519-555-0144",
+    "email": "hello@onpace.example",
+    "addressLine": "100 Harbour Way",
+    "addressCity": "Oakville, ON L6H 0A1",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=100+Harbour+Way+Oakville"
+  },
+  "socials": {
+    "facebook": "https://www.facebook.com/",
+    "linkedin": "https://www.linkedin.com/company/onpace",
+    "instagram": "https://www.instagram.com/"
+  },
+  "nav": {
+    "main": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "About",
+        "to": "/about-us/"
+      }
+    ],
+    "afterServices": [
+      {
+        "label": "Careers",
+        "to": "/careers/"
+      },
+      {
+        "label": "Contact",
+        "to": "/contact-us/"
+      }
+    ],
+    "primary": [
+      {
+        "label": "Rush Delivery",
+        "to": "/rush-delivery-service/",
+        "blurb": "Urgent, direct, non-stop in 2–3 hours."
+      },
+      {
+        "label": "Same Day Delivery",
+        "to": "/same-day-delivery-services/",
+        "blurb": "Order by 11 a.m., delivered today."
+      },
+      {
+        "label": "Next Day Delivery",
+        "to": "/next-day-delivery-services/",
+        "blurb": "Guaranteed next-business-day delivery."
+      },
+      {
+        "label": "Dedicated Courier Services",
+        "to": "/dedicated-courier-service/",
+        "blurb": "A driver and vehicle exclusively yours."
+      }
+    ],
+    "need": [
+      {
+        "label": "Sortation Services",
+        "to": "/package-sortation-systems/",
+        "blurb": "High-speed parcel sorting and routing."
+      },
+      {
+        "label": "Final Mile Delivery",
+        "to": "/final-mile-delivery/",
+        "blurb": "Doorstep delivery with proof."
+      },
+      {
+        "label": "Home Delivery",
+        "to": "/home-delivery-solutions/",
+        "blurb": "Door-to-door residential delivery."
+      },
+      {
+        "label": "E-Commerce Delivery",
+        "to": "/ecommerce-delivery-solutions/",
+        "blurb": "Integrated with your storefront."
+      },
+      {
+        "label": "Mid-Mile Delivery",
+        "to": "/mid-mile-delivery-services/",
+        "blurb": "Warehouse to DC to store."
+      },
+      {
+        "label": "White-Glove Services",
+        "to": "/white-glove-delivery-services/",
+        "blurb": "Inside delivery, assembly, cleanup."
+      },
+      {
+        "label": "Warehousing and Distribution",
+        "to": "/warehousing-distribution-services/",
+        "blurb": "3PL storage, pick, pack and ship."
+      }
+    ],
+    "industry": [
+      {
+        "label": "LTL / FTL",
+        "to": "/for-your-industry/#ltl-ftl"
+      },
+      {
+        "label": "Pick, Pack & Ship",
+        "to": "/for-your-industry/#pick-pack-ship"
+      },
+      {
+        "label": "Alcohol Delivery",
+        "to": "/for-your-industry/#alcohol-delivery"
+      },
+      {
+        "label": "Pharmaceutical",
+        "to": "/for-your-industry/#pharmaceutical"
+      },
+      {
+        "label": "Manufacturers",
+        "to": "/for-your-industry/#manufacturers"
+      },
+      {
+        "label": "Retailers",
+        "to": "/for-your-industry/#retailers"
+      },
+      {
+        "label": "E-Commerce Retailers",
+        "to": "/for-your-industry/#ecommerce-retailers"
+      },
+      {
+        "label": "Third-Party Logistics",
+        "to": "/for-your-industry/#third-party-logistics"
+      }
+    ],
+    "footer": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "About",
+        "to": "/about-us/"
+      },
+      {
+        "label": "Services",
+        "to": "/services/"
+      },
+      {
+        "label": "Latest Articles",
+        "to": "/blog/"
+      },
+      {
+        "label": "Corporate Responsibility",
+        "to": "/corporate-responsibility/"
+      },
+      {
+        "label": "FAQs",
+        "to": "/faqs/"
+      },
+      {
+        "label": "Request A Freight",
+        "to": "/request-a-freight/"
+      },
+      {
+        "label": "Flower Delivery Toronto",
+        "to": "/flower-delivery-toronto/"
+      },
+      {
+        "label": "Christmas Tree Delivery Toronto",
+        "to": "/christmas-tree-delivery-toronto/"
+      }
+    ],
+    "policy": [
+      {
+        "label": "Privacy Policy",
+        "to": "/privacy-policy/"
+      },
+      {
+        "label": "Terms & Condition",
+        "to": "/terms-condition/"
+      },
+      {
+        "label": "Data and Security",
+        "to": "/data-security/"
+      },
+      {
+        "label": "AODA Multi-year Accessibility Plan & Policy",
+        "to": "/multi-year-accessibility-plan-policy/"
+      }
+    ],
+    "shop": [
+      {
+        "label": "Cart",
+        "to": "/cart/"
+      },
+      {
+        "label": "Checkout",
+        "to": "/checkout/"
+      },
+      {
+        "label": "My Account",
+        "to": "/my-account/"
+      }
+    ],
+    "support": [
+      {
+        "label": "Complaints and Suggestions",
+        "to": "/contact-us/#feedback"
+      },
+      {
+        "label": "Get a Quote",
+        "to": "/contact-us/#quote"
+      },
+      {
+        "label": "Tell Us About Your Experience",
+        "to": "/contact-us/#feedback"
+      },
+      {
+        "label": "Customer Login",
+        "to": "/customer-login/"
+      }
+    ]
+  },
+  "home": {
+    "advantage": [
+      {
+        "title": "Advanced Logistics Technology",
+        "desc": "Real-time GPS tracking, automated notifications and API integrations.",
+        "icon": "Cpu"
+      },
+      {
+        "title": "Highly Vetted Driver Network",
+        "desc": "Screened, trained and uniformed drivers you can trust with your brand.",
+        "icon": "UserCheck"
+      },
+      {
+        "title": "Fast, Reliable & Cost-Effective Solutions",
+        "desc": "Optimized routes and transparent pricing without surprises.",
+        "icon": "Gauge"
+      },
+      {
+        "title": "Nationwide & Last-Mile Solutions",
+        "desc": "From the GTA doorstep to national reach via carrier partners.",
+        "icon": "Globe"
+      }
+    ],
+    "proven": [
+      {
+        "title": "Coverage Area",
+        "desc": "GTA, Southwestern Ontario and priority service to Ottawa and Kingston.",
+        "icon": "Map"
+      },
+      {
+        "title": "Quick Turnaround",
+        "desc": "11 a.m. cut-off, 4–5 h basic and 2–3 h rush, direct.",
+        "icon": "Timer"
+      },
+      {
+        "title": "Full Visibility",
+        "desc": "Track every parcel from pick-up to proof of delivery.",
+        "icon": "Eye"
+      },
+      {
+        "title": "Diversified Fleet",
+        "desc": "Sprinter vans to tractor-trailers for every load.",
+        "icon": "Truck"
+      }
+    ],
+    "how_it_works": [
+      {
+        "title": "Create an Account",
+        "desc": "Sign up in minutes and set your preferences.",
+        "icon": "UserPlus"
+      },
+      {
+        "title": "Place an Order",
+        "desc": "Book online, by phone or via integration.",
+        "icon": "ClipboardList"
+      },
+      {
+        "title": "Pick-up and Handling",
+        "desc": "A vetted driver collects and handles your freight.",
+        "icon": "PackageCheck"
+      },
+      {
+        "title": "Tracking",
+        "desc": "Follow progress in real time.",
+        "icon": "Navigation"
+      },
+      {
+        "title": "Delivered & Confirmation",
+        "desc": "Proof of delivery sent instantly.",
+        "icon": "BadgeCheck"
+      }
+    ],
+    "explorer": {
+      "all": [],
+      "tabs": [
+        {
+          "id": "primary",
+          "label": "Primary Services",
+          "items": [
+            {
+              "title": "Sortation",
+              "desc": "High-speed parcel sorting.",
+              "to": "/package-sortation-systems/"
+            },
+            {
+              "title": "Area-code sorting",
+              "desc": "Routes built by postal area.",
+              "to": "/package-sortation-systems/"
+            },
+            {
+              "title": "Dispatch",
+              "desc": "24/7 dispatch and routing.",
+              "to": "/rush-delivery-service/"
+            },
+            {
+              "title": "Pick-and-pack",
+              "desc": "Accurate order fulfilment.",
+              "to": "/for-your-industry/#pick-pack-ship"
+            }
+          ]
+        },
+        {
+          "id": "industry",
+          "label": "For Your Industry",
+          "items": [
+            {
+              "title": "LTL / FTL",
+              "desc": "Cube vans to tractor-trailers.",
+              "to": "/for-your-industry/#ltl-ftl"
+            },
+            {
+              "title": "Pharmaceutical",
+              "desc": "Compliant, temperature-aware.",
+              "to": "/for-your-industry/#pharmaceutical"
+            },
+            {
+              "title": "Retailers",
+              "desc": "Big, bulky and cross-dock.",
+              "to": "/for-your-industry/#retailers"
+            },
+            {
+              "title": "Third-Party Logistics",
+              "desc": "Capacity for 3PLs.",
+              "to": "/for-your-industry/#third-party-logistics"
+            }
+          ]
+        },
+        {
+          "id": "need",
+          "label": "For Your Need",
+          "items": [
+            {
+              "title": "Final Mile",
+              "desc": "Doorstep delivery with proof.",
+              "to": "/final-mile-delivery/"
+            },
+            {
+              "title": "Mid-Mile",
+              "desc": "Warehouse to DC to store.",
+              "to": "/mid-mile-delivery-services/"
+            },
+            {
+              "title": "White Glove",
+              "desc": "Premium inside delivery.",
+              "to": "/white-glove-delivery-services/"
+            },
+            {
+              "title": "Warehousing",
+              "desc": "Flexible 3PL storage.",
+              "to": "/warehousing-distribution-services/"
+            }
+          ]
+        }
+      ]
+    },
+    "mile": [
+      {
+        "title": "Home Delivery",
+        "desc": "Door-to-door residential delivery.",
+        "icon": "Home"
+      },
+      {
+        "title": "E-Commerce Delivery",
+        "desc": "Integrated with your storefront.",
+        "icon": "ShoppingCart"
+      },
+      {
+        "title": "Mid-Mile Delivery",
+        "desc": "Warehouse to distribution centre to store.",
+        "icon": "Route"
+      },
+      {
+        "title": "White Glove Services",
+        "desc": "Inside delivery, assembly and cleanup.",
+        "icon": "Sparkles"
+      }
+    ],
+    "mile_links": [
+      "/home-delivery-solutions/",
+      "/ecommerce-delivery-solutions/",
+      "/mid-mile-delivery-services/",
+      "/white-glove-delivery-services/"
+    ]
+  },
+  "stats": {
+    "home": [
+      {
+        "value": "100M+",
+        "label": "Deliveries"
+      },
+      {
+        "value": "99.8%",
+        "label": "On-Time Performance"
+      },
+      {
+        "value": "20",
+        "label": "Years of Excellence"
+      },
+      {
+        "value": "500K+",
+        "label": "Last-Mile Routes"
+      }
+    ],
+    "about": [
+      {
+        "value": "100M+",
+        "label": "Million Packages Delivered"
+      },
+      {
+        "value": "20",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "15M+",
+        "label": "Million Annual Deliveries"
+      },
+      {
+        "value": "24/7",
+        "label": "Operational Support"
+      },
+      {
+        "value": "500+",
+        "label": "Brands Trust onpace"
+      }
+    ],
+    "illustrative": true
+  },
+  "timeline": {
+    "items": [
+      {
+        "year": "2016",
+        "text": "First partnership — roughly 400,000 packages delivered."
+      },
+      {
+        "year": "2017",
+        "text": "Toronto site opens — 1.5M packages."
+      },
+      {
+        "year": "2018",
+        "text": "Cambridge, Oakville and Mississauga added; same-day, next-day and sortation launched — 3M+ packages."
+      },
+      {
+        "year": "2022",
+        "text": "10+ Ontario sites — 15M+ packages per year."
+      },
+      {
+        "year": "2024",
+        "text": "100M+ packages delivered."
+      }
+    ],
+    "illustrative": true
+  },
+  "awards": {
+    "title": "Award-winning expertise",
+    "body": "Recognised for service excellence in Canadian logistics (illustrative placeholder)."
+  },
+  "about": {
+    "does": [
+      {
+        "title": "Same-Day",
+        "desc": "GTA delivery when ordered by 11 a.m.; 2–3 h rush.",
+        "icon": "Zap"
+      },
+      {
+        "title": "Next-Day",
+        "desc": "Guaranteed next-business-day delivery.",
+        "icon": "CalendarCheck"
+      },
+      {
+        "title": "Rush",
+        "desc": "Direct, non-stop urgent delivery.",
+        "icon": "Rocket"
+      },
+      {
+        "title": "Dedicated Courier",
+        "desc": "A driver and vehicle exclusively yours.",
+        "icon": "UserCheck"
+      },
+      {
+        "title": "Final / Last Mile",
+        "desc": "Doorstep delivery with proof.",
+        "icon": "MapPinned"
+      },
+      {
+        "title": "White Glove",
+        "desc": "Inside delivery, assembly and cleanup.",
+        "icon": "Sparkles"
+      },
+      {
+        "title": "Sortation",
+        "desc": "High-speed parcel sorting.",
+        "icon": "ScanBarcode"
+      },
+      {
+        "title": "Warehousing & Distribution",
+        "desc": "Flexible 3PL storage and fulfilment.",
+        "icon": "Warehouse"
+      },
+      {
+        "title": "E-Commerce",
+        "desc": "Shopify and WooCommerce integrations.",
+        "icon": "ShoppingCart"
+      }
+    ],
+    "serve": [
+      "E-commerce",
+      "Healthcare / Pharma",
+      "Manufacturing",
+      "Legal / Financial",
+      "Retail",
+      "Alcohol / Regulated",
+      "3PL"
+    ],
+    "coverage": [
+      {
+        "t": "GTA",
+        "d": "Same-day, rush and dedicated service."
+      },
+      {
+        "t": "Oakville, Mississauga, Burlington, Hamilton",
+        "d": "Full service coverage."
+      },
+      {
+        "t": "Cambridge, Kitchener-Waterloo, London",
+        "d": "Next-day delivery."
+      },
+      {
+        "t": "Ottawa, Kingston",
+        "d": "Priority / overnight."
+      },
+      {
+        "t": "National",
+        "d": "Via trusted carrier partners."
+      }
+    ],
+    "advantage_blocks": [
+      {
+        "title": "Coverage Area",
+        "desc": "GTA, Southwestern Ontario, Ottawa and Kingston, plus national reach.",
+        "icon": "Map"
+      },
+      {
+        "title": "Quick Turnaround",
+        "desc": "11 a.m. cut-off, 4–5 h basic, 2–3 h rush, direct.",
+        "icon": "Timer"
+      },
+      {
+        "title": "Full Visibility",
+        "desc": "Real-time tracking and proof of delivery.",
+        "icon": "Eye"
+      },
+      {
+        "title": "Diversified Fleet",
+        "desc": "Sprinter vans to tractor-trailers.",
+        "icon": "Truck"
+      },
+      {
+        "title": "Experts in Accessible Logistics Solutions",
+        "desc": "Accessibility built into our service, policy and website.",
+        "icon": "Accessibility"
+      }
+    ]
+  },
+  "careers": {
+    "values": [
+      "Teamwork",
+      "Customer Focus",
+      "Honesty and Integrity",
+      "Positive Attitude",
+      "Open Communication",
+      "Accountability",
+      "Caring"
+    ],
+    "intro": "Join a team that moves parcels, freight and promises on pace. We hire drivers, dispatchers, warehouse teams and logistics specialists across Ontario.",
+    "mission": "To make delivery simple, reliable and human for every business and customer we serve.",
+    "vision": "To be the most trusted logistics partner in Canada, known for people who care and technology that keeps everyone informed.",
+    "benefits": [
+      {
+        "title": "Competitive pay",
+        "desc": "Fair, transparent pay with regular reviews.",
+        "icon": "BadgeDollarSign"
+      },
+      {
+        "title": "Training and growth",
+        "desc": "Paid onboarding and clear paths to lead and manager roles.",
+        "icon": "TrendingUp"
+      },
+      {
+        "title": "Supportive team",
+        "desc": "Open communication and managers who listen.",
+        "icon": "Users"
+      },
+      {
+        "title": "Safety first",
+        "desc": "Proper equipment, safety training and a no-blame reporting culture.",
+        "icon": "ShieldCheck"
+      }
+    ],
+    "why_join": [
+      "Work with a growing Canadian logistics team",
+      "Learn modern tracking and routing technology",
+      "Be recognised for great service",
+      "Build a long-term career, not just a job"
+    ]
+  },
+  "trusted_by": [
+    "Northwind Foods",
+    "Maple & Co",
+    "Lakeshore Pharma",
+    "Bluebird Retail",
+    "Granite Works",
+    "Harbourline"
+  ],
+  "jobs_show_sample": true
+}

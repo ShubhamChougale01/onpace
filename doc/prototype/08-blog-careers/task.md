@@ -1,0 +1,11 @@
+# 08 Blog & Careers — Tasks
+- [x] Write 5 posts (same-day vs rush, last-mile trends, choosing a 3PL, white-glove, e-commerce fulfilment)
+- [x] 2 authors with bios
+- [x] `/blog/` index with category filter and pagination
+- [x] `/blog/:slug/` template (markdown render, author, date, related posts)
+- [x] `BlogPosting` JSON-LD
+- [x] Home "3 latest posts" component
+- [x] `/careers/` (mission, vision, values, benefits, CTA)
+- [x] `/current-opportunities/` jobs table + empty state
+- [x] Seed 3 jobs and an empty-state toggle
+- [x] Vitest: filter, empty state, 404 post

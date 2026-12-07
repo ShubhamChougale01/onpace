@@ -1,0 +1,14 @@
+# 05 Forms & Submissions — Tasks
+- [x] Models + migration: quote_request, contact_message, feedback, freight_request
+- [x] Schemas with validation (email, lengths, required)
+- [x] `POST /forms/quote|contact|feedback|freight` returning `201 {id}`
+- [x] Honeypot check and rate limiter
+- [x] Optional SMTP stub documented in `.env.example`
+- [x] `QuoteForm` component (hidden page + referrer)
+- [x] Place QuoteForm on Home, Services hub and service pages
+- [x] Contact page: contact form + feedback form + HR block
+- [x] `/request-a-freight/` page and form
+- [x] `/thank-you/` page
+- [x] Zod schemas matching server rules; `aria-live` error summary
+- [x] pytest: valid, invalid, honeypot, rate limit
+- [x] Vitest: client validation and redirect

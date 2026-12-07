@@ -1,0 +1,6 @@
+# one extended-regex per line; case-insensitive
+go ?logistics
+gologistics
+905[-. ]?813[-. ]?2188
+2770 Plymouth
+L6H ?6Y4

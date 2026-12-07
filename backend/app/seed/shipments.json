@@ -1,0 +1,30 @@
+{
+  "customer": {"email": "demo@onpace.example", "name": "Demo Customer", "password": "demo-pass-123"},
+  "shipments": [
+    {
+      "tracking_no": "ONB-100001", "status": "in_transit", "origin": "Oakville, ON", "destination": "Ottawa, ON", "eta": "2026-12-09",
+      "events": [
+        {"status": "created", "location": "Oakville, ON", "note": "Shipment created", "occurred_at": "2026-12-06T09:15:00"},
+        {"status": "picked_up", "location": "Oakville, ON", "note": "Picked up by driver", "occurred_at": "2026-12-06T13:40:00"},
+        {"status": "in_transit", "location": "Kingston, ON", "note": "Departed regional hub", "occurred_at": "2026-12-07T08:05:00"}
+      ]
+    },
+    {
+      "tracking_no": "ONB-100002", "status": "delivered", "origin": "Mississauga, ON", "destination": "Toronto, ON", "eta": "2026-12-04",
+      "events": [
+        {"status": "created", "location": "Mississauga, ON", "note": "Shipment created", "occurred_at": "2026-12-03T10:00:00"},
+        {"status": "picked_up", "location": "Mississauga, ON", "note": "Picked up by driver", "occurred_at": "2026-12-03T14:20:00"},
+        {"status": "out_for_delivery", "location": "Toronto, ON", "note": "Out for delivery", "occurred_at": "2026-12-04T08:30:00"},
+        {"status": "delivered", "location": "Toronto, ON", "note": "Delivered — signed by reception", "occurred_at": "2026-12-04T11:12:00"}
+      ]
+    },
+    {
+      "tracking_no": "ONB-100003", "status": "exception", "origin": "Hamilton, ON", "destination": "London, ON", "eta": "2026-12-08",
+      "events": [
+        {"status": "created", "location": "Hamilton, ON", "note": "Shipment created", "occurred_at": "2026-12-05T11:00:00"},
+        {"status": "picked_up", "location": "Hamilton, ON", "note": "Picked up by driver", "occurred_at": "2026-12-05T15:10:00"},
+        {"status": "exception", "location": "London, ON", "note": "Delivery attempted — recipient unavailable. Reschedule requested.", "occurred_at": "2026-12-06T16:45:00"}
+      ]
+    }
+  ]
+}

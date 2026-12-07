@@ -1,0 +1,59 @@
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/sora/700.css';
+@import '@fontsource/sora/800.css';
+@import 'tailwindcss';
+@import './tokens.css';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme inline {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Sora', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-surface-2: var(--color-surface-2);
+  --color-fg: var(--color-text);
+  --color-muted: var(--color-muted);
+  --color-brand: var(--color-primary);
+  --color-on-brand: var(--color-on-primary);
+  --color-accent: var(--color-accent);
+  --color-on-accent: var(--color-on-accent);
+  --color-line: var(--color-border);
+  --color-line-soft: var(--color-border-soft);
+  --color-link: var(--color-link);
+  --color-danger: var(--color-danger);
+  --color-success: var(--color-success);
+  --radius-card: var(--radius-md);
+  --radius-xl2: var(--radius-lg);
+}
+
+html { scroll-behavior: smooth; color-scheme: light; }
+html[data-theme='dark'] { color-scheme: dark; }
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.6;
+}
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; line-height: 1.12; }
+:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; border-radius: 6px; }
+
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px) saturate(1.4);
+  box-shadow: var(--shadow-soft);
+}
+
+/* route-line hero motif */
+.route-line { stroke-dasharray: 8 14; animation: route-dash 2.4s linear infinite; }
+.route-truck { offset-rotate: auto; animation: route-move 9s linear infinite; }
+@keyframes route-dash { to { stroke-dashoffset: -44; } }
+@keyframes route-move { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

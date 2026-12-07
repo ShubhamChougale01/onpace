@@ -1,0 +1,2147 @@
+{
+  "groups": [
+    {
+      "slug": "primary",
+      "title": "Primary Services",
+      "sort": 1
+    },
+    {
+      "slug": "need",
+      "title": "For Your Need",
+      "sort": 2
+    },
+    {
+      "slug": "industry",
+      "title": "For Your Industry",
+      "sort": 3
+    },
+    {
+      "slug": "landing",
+      "title": "Landing Pages",
+      "sort": 4
+    }
+  ],
+  "services": [
+    {
+      "slug": "same-day",
+      "group": "primary",
+      "path": "/same-day-delivery-services/",
+      "icon": "Zap",
+      "sort": 0,
+      "nav_title": "Same Day Delivery",
+      "hero_title": "Same Day Delivery Services in Toronto & the GTA",
+      "hero_sub": "Toronto & GTA same-day courier — order by 11 a.m. and have it delivered before the day ends.",
+      "summary": "Reliable same-day courier and parcel delivery across Toronto and the GTA. Order by 11 a.m., delivered today.",
+      "meta_title": "Same Day Delivery Services in Toronto & the GTA",
+      "meta_desc": "Reliable same-day courier and parcel delivery across Toronto and the GTA. Order by 11 a.m., delivered today.",
+      "sections": {
+        "types": {
+          "heading": "Our same-day delivery services",
+          "items": [
+            {
+              "title": "Same-Day Courier",
+              "desc": "Documents and small parcels picked up and delivered within hours.",
+              "icon": "Bike"
+            },
+            {
+              "title": "Parcel Delivery",
+              "desc": "Reliable same-day parcel delivery for businesses of every size.",
+              "icon": "Package"
+            },
+            {
+              "title": "Freight Services",
+              "desc": "Pallets and larger loads moved the same day across the GTA.",
+              "icon": "Truck"
+            },
+            {
+              "title": "On-Demand & Scheduled",
+              "desc": "Book a one-off urgent run or schedule recurring daily routes.",
+              "icon": "CalendarClock"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is same-day delivery in the GTA?",
+          "body": [
+            "Same-day delivery means your shipment is collected and delivered on the day you book it. Orders placed by 11 a.m. qualify for same-day service across the GTA.",
+            "Basic delivery takes 4–5 hours when ordered before 1 p.m., and rush service gets there in 2–3 hours."
+          ]
+        },
+        "features": {
+          "heading": "Service options",
+          "items": [
+            {
+              "title": "Same-Day Service",
+              "desc": "Order by 11 a.m. for delivery by end of day.",
+              "icon": "Sun"
+            },
+            {
+              "title": "Basic Delivery",
+              "desc": "4–5 hours when ordered before 1 p.m.",
+              "icon": "Clock"
+            },
+            {
+              "title": "Rush",
+              "desc": "2–3 hours, direct with no stops.",
+              "icon": "Gauge"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why choose onpace for same-day delivery",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Deliveries"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "500K+",
+              "label": "Route miles"
+            }
+          ],
+          "points": [
+            "Vetted couriers with background checks",
+            "Real-time tracking technology",
+            "Robust security protocols for every parcel",
+            "Instant delivery confirmation"
+          ]
+        },
+        "steps": {
+          "heading": "How it works",
+          "items": [
+            {
+              "title": "Request pickup online",
+              "desc": "Book in minutes with our form or by phone."
+            },
+            {
+              "title": "Confirm shipment details",
+              "desc": "We verify size, weight and timing and confirm the price."
+            },
+            {
+              "title": "Real-time tracking",
+              "desc": "Follow your driver from pick-up to doorstep."
+            },
+            {
+              "title": "Delivered by end of day",
+              "desc": "You receive instant confirmation with proof of delivery."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Industries we serve",
+          "items": [
+            "E-commerce retailers",
+            "Florists",
+            "Hospitals and labs",
+            "Legal firms",
+            "Manufacturers and distributors"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Speed you can plan around",
+              "desc": "Predictable cut-offs and delivery windows.",
+              "icon": "Timer"
+            },
+            {
+              "title": "Happier customers",
+              "desc": "Same-day arrival raises satisfaction and repeat orders.",
+              "icon": "Smile"
+            },
+            {
+              "title": "Secure handling",
+              "desc": "Sealed, tracked and signed for.",
+              "icon": "ShieldCheck"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "next-day",
+      "group": "primary",
+      "path": "/next-day-delivery-services/",
+      "icon": "CalendarCheck",
+      "sort": 1,
+      "nav_title": "Next Day Delivery",
+      "hero_title": "Next Day Delivery Services Across Ontario",
+      "hero_sub": "Priority scheduling, affordable rates and wide coverage — delivered by the next business day.",
+      "summary": "Guaranteed next-business-day delivery with priority scheduling, affordable rates and real-time visibility.",
+      "meta_title": "Next Day Delivery Services Across Ontario",
+      "meta_desc": "Guaranteed next-business-day delivery with priority scheduling, affordable rates and real-time visibility.",
+      "sections": {
+        "types": {
+          "heading": "Flexible next-day options",
+          "items": [
+            {
+              "title": "Overnight Shipping",
+              "desc": "Picked up tonight, delivered first thing tomorrow.",
+              "icon": "Moon"
+            },
+            {
+              "title": "2 Day Shipping",
+              "desc": "A cost-effective option for less urgent freight.",
+              "icon": "Calendar"
+            },
+            {
+              "title": "Next Day Domestic",
+              "desc": "Guaranteed next-business-day delivery within Ontario.",
+              "icon": "MapPin"
+            },
+            {
+              "title": "Next Day Expedited",
+              "desc": "Earlier delivery windows for time-sensitive loads.",
+              "icon": "Rocket"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is next-day delivery?",
+          "body": [
+            "Next-day delivery guarantees your shipment arrives on the next business day. It balances speed and cost, ideal for replenishment, B2B orders and e-commerce.",
+            "onpace combines priority scheduling with a wide Ontario network to keep promises on time."
+          ]
+        },
+        "features": {
+          "heading": "What you get",
+          "items": [
+            {
+              "title": "Priority Scheduling",
+              "desc": "Your freight is routed first.",
+              "icon": "ListOrdered"
+            },
+            {
+              "title": "Affordable Rates",
+              "desc": "Transparent pricing with no surprises.",
+              "icon": "BadgeDollarSign"
+            },
+            {
+              "title": "Wide Coverage",
+              "desc": "Across the GTA and key Ontario cities.",
+              "icon": "Globe"
+            },
+            {
+              "title": "Real-Time Visibility",
+              "desc": "Track every milestone online.",
+              "icon": "Eye"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why choose onpace for next-day delivery",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Deliveries"
+            },
+            {
+              "value": "500K+",
+              "label": "Routes"
+            },
+            {
+              "value": "20+",
+              "label": "Years"
+            },
+            {
+              "value": "99%",
+              "label": "On-time"
+            }
+          ],
+          "points": [
+            "Speed backed by a dense route network",
+            "Specialists in high-value and secure goods",
+            "Dedicated account support",
+            "Proof of delivery on every drop"
+          ]
+        },
+        "steps": {
+          "heading": "How it works",
+          "items": [
+            {
+              "title": "Book online or by phone",
+              "desc": "Share pick-up, drop-off and package details."
+            },
+            {
+              "title": "Pick-up",
+              "desc": "A vetted driver collects your freight."
+            },
+            {
+              "title": "Real-time tracking",
+              "desc": "Follow progress through our network."
+            },
+            {
+              "title": "Next-business-day delivery",
+              "desc": "Guaranteed delivery with confirmation."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Coverage",
+          "items": [
+            "Toronto",
+            "Mississauga",
+            "Brampton",
+            "Vaughan",
+            "Markham",
+            "Richmond Hill",
+            "Oakville",
+            "Hamilton",
+            "and more"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Lower cost than same-day",
+              "desc": "Pay for speed only where it matters.",
+              "icon": "PiggyBank"
+            },
+            {
+              "title": "Reliable promise",
+              "desc": "Delivery commitments you can share with customers.",
+              "icon": "BadgeCheck"
+            },
+            {
+              "title": "Secure handling",
+              "desc": "Specialist care for high-value freight.",
+              "icon": "Lock"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "rush",
+      "group": "primary",
+      "path": "/rush-delivery-service/",
+      "icon": "Rocket",
+      "sort": 2,
+      "nav_title": "Rush Delivery",
+      "hero_title": "Rush Delivery Service — Urgent Courier in Toronto & the GTA",
+      "hero_sub": "When it cannot wait, our rush couriers go direct — typically in 2–3 hours.",
+      "summary": "Rush courier and urgent freight in the GTA with direct non-stop transport and 24/7 dispatch.",
+      "meta_title": "Rush Delivery Service — Urgent Courier in Toronto & the GTA",
+      "meta_desc": "Rush courier and urgent freight in the GTA with direct non-stop transport and 24/7 dispatch.",
+      "sections": {
+        "types": {
+          "heading": "Rush offerings",
+          "items": [
+            {
+              "title": "Rush Courier Toronto",
+              "desc": "Direct urgent courier across the city.",
+              "icon": "Bike"
+            },
+            {
+              "title": "Rush Freight GTA",
+              "desc": "Urgent pallets and larger loads.",
+              "icon": "Truck"
+            },
+            {
+              "title": "Urgent Courier GTA",
+              "desc": "Emergency documents and parcels, any time.",
+              "icon": "Siren"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is rush delivery?",
+          "body": [
+            "Rush delivery is the fastest way to move a shipment: a driver is dispatched immediately and travels directly to the destination with no other stops.",
+            "It is built for emergencies such as missing parts, medical supplies and critical documents."
+          ]
+        },
+        "features": {
+          "heading": "Key features",
+          "items": [
+            {
+              "title": "Guaranteed on-time",
+              "desc": "We commit to a delivery window.",
+              "icon": "BadgeCheck"
+            },
+            {
+              "title": "Real-time tracking",
+              "desc": "Live GPS from pick-up to drop.",
+              "icon": "Navigation"
+            },
+            {
+              "title": "Dedicated courier teams",
+              "desc": "Drivers focused on urgent work.",
+              "icon": "Users"
+            },
+            {
+              "title": "Flexible scheduling",
+              "desc": "Book now or plan ahead.",
+              "icon": "CalendarClock"
+            },
+            {
+              "title": "Direct non-stop transport",
+              "desc": "No consolidation, no detours.",
+              "icon": "MoveRight"
+            },
+            {
+              "title": "Specialized handling",
+              "desc": "Fragile and sensitive freight.",
+              "icon": "PackageCheck"
+            },
+            {
+              "title": "Smart route optimization",
+              "desc": "Traffic-aware routing in real time.",
+              "icon": "Route"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why onpace",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Deliveries"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "500K+",
+              "label": "Route miles"
+            }
+          ],
+          "points": [
+            "Proven on-time record",
+            "Tracking technology",
+            "Dedicated urgent fleet",
+            "Transparent pricing",
+            "24/7 dispatch"
+          ]
+        },
+        "steps": {
+          "heading": "How rush delivery works",
+          "items": [
+            {
+              "title": "Call or book online",
+              "desc": "Dispatch confirms availability immediately."
+            },
+            {
+              "title": "Courier dispatched",
+              "desc": "The nearest driver is assigned."
+            },
+            {
+              "title": "Direct transport",
+              "desc": "Non-stop to the destination."
+            },
+            {
+              "title": "Delivered & confirmed",
+              "desc": "Proof of delivery sent instantly."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Industries & uses",
+          "items": [
+            "Manufacturing parts",
+            "Medical supplies",
+            "Retail replenishment",
+            "Emergency documents",
+            "Electronics"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Faster deliveries",
+              "desc": "Often 2–3 hours door to door.",
+              "icon": "Gauge"
+            },
+            {
+              "title": "Direct process",
+              "desc": "One driver, one destination.",
+              "icon": "Crosshair"
+            },
+            {
+              "title": "Transparent communication",
+              "desc": "Updates at every step.",
+              "icon": "MessageSquare"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "dedicated",
+      "group": "primary",
+      "path": "/dedicated-courier-service/",
+      "icon": "UserCheck",
+      "sort": 3,
+      "nav_title": "Dedicated Courier Services",
+      "hero_title": "Dedicated Courier Service",
+      "hero_sub": "A courier and vehicle dedicated exclusively to your business, planned around your needs.",
+      "summary": "A driver and vehicle dedicated exclusively to your business — personal attention, secure handling and tailored planning.",
+      "meta_title": "Dedicated Courier Service",
+      "meta_desc": "A driver and vehicle dedicated exclusively to your business — personal attention, secure handling and tailored planning.",
+      "sections": {
+        "types": {
+          "heading": "Dedicated offerings",
+          "items": [
+            {
+              "title": "Dedicated Freight",
+              "desc": "Exclusive vehicles for your freight.",
+              "icon": "Truck"
+            },
+            {
+              "title": "Exclusive Delivery",
+              "desc": "Your parcels only — no shared loads.",
+              "icon": "Gem"
+            },
+            {
+              "title": "Custom Delivery Solutions",
+              "desc": "Routes and schedules built around you.",
+              "icon": "SlidersHorizontal"
+            },
+            {
+              "title": "Dedicated Delivery System",
+              "desc": "A repeatable, managed delivery programme.",
+              "icon": "Workflow"
+            },
+            {
+              "title": "Exclusive Deliveries",
+              "desc": "One-off exclusive runs for critical items.",
+              "icon": "Star"
+            },
+            {
+              "title": "Custom Freight Delivery",
+              "desc": "Specialized equipment and handling.",
+              "icon": "Boxes"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is a dedicated courier service?",
+          "body": [
+            "A dedicated courier service assigns a driver and vehicle exclusively to your business for a day, a route or a long-term contract.",
+            "You get consistency, familiarity with your products and direct communication — without sharing capacity with other customers."
+          ]
+        },
+        "features": {
+          "heading": "Why choose us",
+          "items": [
+            {
+              "title": "Personal attention",
+              "desc": "The same driver who knows your business.",
+              "icon": "HeartHandshake"
+            },
+            {
+              "title": "Speed",
+              "desc": "No stops for other customers.",
+              "icon": "Gauge"
+            },
+            {
+              "title": "Secure handling",
+              "desc": "Controlled chain of custody.",
+              "icon": "ShieldCheck"
+            },
+            {
+              "title": "Technology",
+              "desc": "Live tracking and proof of delivery.",
+              "icon": "Cpu"
+            },
+            {
+              "title": "Dedicated support",
+              "desc": "A named account contact.",
+              "icon": "Headset"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Proven at scale",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Deliveries"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "500K+",
+              "label": "Route miles"
+            }
+          ],
+          "points": [
+            "Vetted driver network",
+            "Flexible fleet from sprinter vans to trucks",
+            "Predictable pricing",
+            "Tailored planning"
+          ]
+        },
+        "steps": {
+          "heading": "How it works",
+          "items": [
+            {
+              "title": "Request",
+              "desc": "Tell us what you need to move."
+            },
+            {
+              "title": "Share details",
+              "desc": "Volumes, locations, timing and handling."
+            },
+            {
+              "title": "Tailored planning",
+              "desc": "We design the route and schedule."
+            },
+            {
+              "title": "Assign dedicated courier",
+              "desc": "A driver and vehicle assigned to you."
+            },
+            {
+              "title": "Real-time tracking and communication",
+              "desc": "Direct line to your driver and dispatch."
+            },
+            {
+              "title": "Delivery confirmation and feedback",
+              "desc": "Proof of delivery and continuous improvement."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Industries",
+          "items": [
+            "Healthcare & Medical",
+            "Legal & Financial",
+            "Retail",
+            "Manufacturing",
+            "E-commerce"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Consistency",
+              "desc": "Same driver, same standards.",
+              "icon": "Repeat"
+            },
+            {
+              "title": "Flexibility",
+              "desc": "Scale up or down as demand changes.",
+              "icon": "Scaling"
+            },
+            {
+              "title": "Control",
+              "desc": "You decide timing and handling.",
+              "icon": "ToggleRight"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "sortation",
+      "group": "need",
+      "path": "/package-sortation-systems/",
+      "icon": "ScanBarcode",
+      "sort": 4,
+      "nav_title": "Sortation Services",
+      "hero_title": "Package Sortation Services",
+      "hero_sub": "High-speed, accurate parcel sorting that scales with your volume.",
+      "summary": "Automated and manual parcel sortation, cross-docking and dispatch with real-time visibility.",
+      "meta_title": "Package Sortation Services",
+      "meta_desc": "Automated and manual parcel sortation, cross-docking and dispatch with real-time visibility.",
+      "sections": {
+        "types": {
+          "heading": "Our sortation services",
+          "items": [
+            {
+              "title": "Parcel Processing",
+              "desc": "Professional parcel processing built for speed and accuracy.",
+              "icon": "Boxes"
+            },
+            {
+              "title": "Automated Sortation",
+              "desc": "Professional automated sortation built for speed and accuracy.",
+              "icon": "Boxes"
+            },
+            {
+              "title": "Manual Sorting",
+              "desc": "Professional manual sorting built for speed and accuracy.",
+              "icon": "Boxes"
+            },
+            {
+              "title": "E-commerce Parcel Sorting",
+              "desc": "Professional e-commerce parcel sorting built for speed and accuracy.",
+              "icon": "Boxes"
+            },
+            {
+              "title": "Distribution Centre Sortation",
+              "desc": "Professional distribution centre sortation built for speed and accuracy.",
+              "icon": "Boxes"
+            },
+            {
+              "title": "Cross-Docking & Consolidation",
+              "desc": "Professional cross-docking & consolidation built for speed and accuracy.",
+              "icon": "Boxes"
+            },
+            {
+              "title": "Integrated Warehouse & Sortation",
+              "desc": "Professional integrated warehouse & sortation built for speed and accuracy.",
+              "icon": "Boxes"
+            },
+            {
+              "title": "Package Routing & Dispatch",
+              "desc": "Professional package routing & dispatch built for speed and accuracy.",
+              "icon": "Boxes"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "Why sortation matters",
+          "body": [
+            "Sortation is the heart of an efficient delivery network: every parcel is identified, grouped and routed to the right vehicle and destination.",
+            "Accurate sortation cuts transit time, reduces mis-deliveries and keeps your customers informed."
+          ]
+        },
+        "features": {
+          "heading": "Key features",
+          "items": [
+            {
+              "title": "Precision & Accuracy",
+              "desc": "Barcode-verified at every stage.",
+              "icon": "Crosshair"
+            },
+            {
+              "title": "Seamless Integration",
+              "desc": "Connects to your WMS, OMS and carriers.",
+              "icon": "Plug"
+            },
+            {
+              "title": "High-Speed Processing",
+              "desc": "Thousands of parcels per hour.",
+              "icon": "Zap"
+            },
+            {
+              "title": "Smart Adaptive Scalability",
+              "desc": "Handle peaks without extra overhead.",
+              "icon": "Scaling"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why choose onpace",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Packages"
+            },
+            {
+              "value": "10+",
+              "label": "Ontario sites"
+            },
+            {
+              "value": "99%",
+              "label": "Accuracy"
+            },
+            {
+              "value": "20+",
+              "label": "Years"
+            }
+          ],
+          "points": [
+            "Cutting-edge technology",
+            "Customized solutions",
+            "Experienced team",
+            "Transparent reporting"
+          ]
+        },
+        "steps": {
+          "heading": "Our sortation process",
+          "items": [
+            {
+              "title": "Shipment receiving",
+              "desc": "Inbound freight is checked in and staged."
+            },
+            {
+              "title": "Barcode scanning and verification",
+              "desc": "Every parcel is scanned and validated."
+            },
+            {
+              "title": "Intelligent sortation",
+              "desc": "Parcels routed by area code and service level."
+            },
+            {
+              "title": "Dispatch",
+              "desc": "Loaded and handed to route drivers."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Who uses sortation",
+          "items": [
+            "E-commerce brands",
+            "Carriers and couriers",
+            "Retailers",
+            "3PLs"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Fast processing",
+              "desc": "Shorter dwell time.",
+              "icon": "Timer"
+            },
+            {
+              "title": "Scalability",
+              "desc": "Peak-season ready.",
+              "icon": "TrendingUp"
+            },
+            {
+              "title": "Real-time visibility",
+              "desc": "Status at every scan.",
+              "icon": "Eye"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "final-mile",
+      "group": "need",
+      "path": "/final-mile-delivery/",
+      "icon": "MapPinned",
+      "sort": 5,
+      "nav_title": "Final Mile Delivery",
+      "hero_title": "Final Mile Delivery Services",
+      "hero_sub": "The last leg is the one your customer remembers. We make it count.",
+      "summary": "Final mile and last-mile delivery across the GTA with dedicated drivers, tracking and proof of delivery.",
+      "meta_title": "Final Mile Delivery Services",
+      "meta_desc": "Final mile and last-mile delivery across the GTA with dedicated drivers, tracking and proof of delivery.",
+      "sections": {
+        "types": {
+          "heading": "Final mile delivery types",
+          "items": [
+            {
+              "title": "Residential",
+              "desc": "Reliable home delivery with scheduling options.",
+              "icon": "Home"
+            },
+            {
+              "title": "B2B Last Mile",
+              "desc": "Deliveries to businesses and job sites.",
+              "icon": "Building2"
+            },
+            {
+              "title": "Same-Day",
+              "desc": "Order by 11 a.m., delivered today.",
+              "icon": "Zap"
+            },
+            {
+              "title": "Temperature-Controlled",
+              "desc": "Cold-chain for sensitive goods.",
+              "icon": "Snowflake"
+            },
+            {
+              "title": "White Glove",
+              "desc": "Inside delivery, assembly and cleanup.",
+              "icon": "Sparkles"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is final mile delivery?",
+          "body": [
+            "Final mile is the last step of the supply chain: moving a parcel from the local hub to the customer’s door.",
+            "It is the most expensive and most visible leg, so quality and communication matter."
+          ]
+        },
+        "features": {
+          "heading": "Why choose us",
+          "items": [
+            {
+              "title": "Experience",
+              "desc": "Two decades in last-mile.",
+              "icon": "Award"
+            },
+            {
+              "title": "GTA coverage",
+              "desc": "Dense routes across the region.",
+              "icon": "Map"
+            },
+            {
+              "title": "Real-time tracking",
+              "desc": "Customers see progress live.",
+              "icon": "Navigation"
+            },
+            {
+              "title": "Flexible options",
+              "desc": "Time windows, evenings, weekends.",
+              "icon": "CalendarClock"
+            },
+            {
+              "title": "Vetted drivers",
+              "desc": "Screened, trained and uniformed.",
+              "icon": "UserCheck"
+            },
+            {
+              "title": "Cost-effective",
+              "desc": "Optimized routes lower cost per drop.",
+              "icon": "BadgeDollarSign"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Trusted by top businesses",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Deliveries"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "500K+",
+              "label": "Route miles"
+            }
+          ],
+          "points": [
+            "Dedicated drivers",
+            "Advanced technology",
+            "Flexible options",
+            "Customer satisfaction focus"
+          ]
+        },
+        "steps": {
+          "heading": "Our process",
+          "items": [
+            {
+              "title": "Shipment request",
+              "desc": "Order via portal, API or phone."
+            },
+            {
+              "title": "Verification and planning",
+              "desc": "We validate addresses and plan routes."
+            },
+            {
+              "title": "Pickup and dispatch",
+              "desc": "Collected and dispatched to a driver."
+            },
+            {
+              "title": "Tracking activation",
+              "desc": "Customers receive a live tracking link."
+            },
+            {
+              "title": "Transit and handling",
+              "desc": "Careful handling en route."
+            },
+            {
+              "title": "Secure delivery with proof",
+              "desc": "Signature or photo proof of delivery."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Who we deliver for",
+          "items": [
+            "Retailers",
+            "E-commerce brands",
+            "Furniture and appliance sellers",
+            "Healthcare providers"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of outsourcing final mile",
+          "items": [
+            {
+              "title": "Lower costs",
+              "desc": "Avoid fleet and staffing overhead.",
+              "icon": "PiggyBank"
+            },
+            {
+              "title": "Faster delivery",
+              "desc": "Optimized routes and local hubs.",
+              "icon": "Gauge"
+            },
+            {
+              "title": "Better customer experience",
+              "desc": "Proactive updates and proof of delivery.",
+              "icon": "Smile"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "home",
+      "group": "need",
+      "path": "/home-delivery-solutions/",
+      "icon": "Home",
+      "sort": 6,
+      "nav_title": "Home Delivery",
+      "hero_title": "Home Delivery Solutions",
+      "hero_sub": "Door-to-door delivery that customers trust, from the GTA to across Canada.",
+      "summary": "Door-to-door residential and e-commerce home delivery across the GTA and Canada.",
+      "meta_title": "Home Delivery Solutions",
+      "meta_desc": "Door-to-door residential and e-commerce home delivery across the GTA and Canada.",
+      "sections": {
+        "types": {
+          "heading": "Home delivery services",
+          "items": [
+            {
+              "title": "Residential Home Delivery",
+              "desc": "Careful delivery to homes and condos.",
+              "icon": "Home"
+            },
+            {
+              "title": "E-commerce Home Delivery",
+              "desc": "GTA and Canada-wide e-commerce parcels.",
+              "icon": "ShoppingBag"
+            },
+            {
+              "title": "Parcel Delivery for Businesses",
+              "desc": "Business-to-consumer parcel programs.",
+              "icon": "Package"
+            },
+            {
+              "title": "Last Mile",
+              "desc": "GTA and Canada last-mile coverage.",
+              "icon": "MapPin"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "Home delivery, done properly",
+          "body": [
+            "Home delivery means shipments arrive where your customers are, when they expect them. Our drivers are vetted, uniformed and trained to treat every home with care.",
+            "Customers get tracking links and proactive notifications from dispatch to doorstep."
+          ]
+        },
+        "features": {
+          "heading": "Key features",
+          "items": [
+            {
+              "title": "Door-to-Door",
+              "desc": "Pick-up to doorstep, handled end to end.",
+              "icon": "DoorOpen"
+            },
+            {
+              "title": "Real-Time Tracking",
+              "desc": "Live status and ETA.",
+              "icon": "Navigation"
+            },
+            {
+              "title": "Flexible Scheduling",
+              "desc": "Time windows that suit customers.",
+              "icon": "CalendarClock"
+            },
+            {
+              "title": "Secure Handling",
+              "desc": "Careful, signed-for delivery.",
+              "icon": "ShieldCheck"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why choose onpace",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Deliveries"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "500K+",
+              "label": "Route miles"
+            }
+          ],
+          "points": [
+            "GTA reliability",
+            "24/7 support",
+            "Expert parcel handling",
+            "Tracking technology",
+            "Optimized last mile",
+            "Published performance metrics",
+            "Transparent pricing",
+            "E-commerce and residential expertise"
+          ]
+        },
+        "steps": {
+          "heading": "How it works",
+          "items": [
+            {
+              "title": "Book online or via integration",
+              "desc": "Portal, API or store plug-in."
+            },
+            {
+              "title": "Verification and dispatch",
+              "desc": "Address validation and route assignment."
+            },
+            {
+              "title": "Real-time transit tracking",
+              "desc": "Live updates for you and your customer."
+            },
+            {
+              "title": "Delivery",
+              "desc": "Handed over with proof of delivery."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Perfect for",
+          "items": [
+            "Online retailers",
+            "Furniture sellers",
+            "Subscription boxes",
+            "Local businesses"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Happy customers",
+              "desc": "Accurate ETAs and polite drivers.",
+              "icon": "Smile"
+            },
+            {
+              "title": "Fewer failed deliveries",
+              "desc": "Notifications and rescheduling.",
+              "icon": "RotateCcw"
+            },
+            {
+              "title": "Scalable",
+              "desc": "Handle peaks with ease.",
+              "icon": "TrendingUp"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "ecommerce",
+      "group": "need",
+      "path": "/ecommerce-delivery-solutions/",
+      "icon": "ShoppingCart",
+      "sort": 7,
+      "nav_title": "E-Commerce Delivery",
+      "hero_title": "E-Commerce Delivery Solutions",
+      "hero_sub": "Speed, innovation, flexibility and professionalism for every online order.",
+      "summary": "Integrated e-commerce delivery for Shopify, WooCommerce and Magento with tracking, returns and scalable fulfilment.",
+      "meta_title": "E-Commerce Delivery Solutions",
+      "meta_desc": "Integrated e-commerce delivery for Shopify, WooCommerce and Magento with tracking, returns and scalable fulfilment.",
+      "sections": {
+        "types": {
+          "heading": "E-commerce shipping options",
+          "items": [
+            {
+              "title": "Expedited",
+              "desc": "Fast shipping that wins checkout conversions.",
+              "icon": "Rocket"
+            },
+            {
+              "title": "Last-Mile",
+              "desc": "Premium last-mile with tracking.",
+              "icon": "MapPin"
+            },
+            {
+              "title": "Standard",
+              "desc": "Cost-effective e-commerce shipping.",
+              "icon": "Package"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is e-commerce delivery?",
+          "body": [
+            "E-commerce delivery covers everything between \"Place order\" and \"Delivered\": integration, fulfilment, sortation, last mile and returns.",
+            "We plug into your storefront and handle the physical side so you can focus on selling."
+          ]
+        },
+        "features": {
+          "heading": "Key features",
+          "items": [
+            {
+              "title": "Automated Shipping Notifications",
+              "desc": "Customers stay informed automatically.",
+              "icon": "BellRing"
+            },
+            {
+              "title": "Simplified Returns Management",
+              "desc": "Easy reverse logistics.",
+              "icon": "Undo2"
+            },
+            {
+              "title": "Real-Time Order Tracking",
+              "desc": "Branded tracking experience.",
+              "icon": "Navigation"
+            },
+            {
+              "title": "Customizable Shipping Options",
+              "desc": "Offer the speeds your customers want.",
+              "icon": "SlidersHorizontal"
+            },
+            {
+              "title": "Scalable Fulfillment Infrastructure",
+              "desc": "From start-up to peak season.",
+              "icon": "Scaling"
+            },
+            {
+              "title": "Secure Handling",
+              "desc": "Careful, tracked handling.",
+              "icon": "ShieldCheck"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why choose us",
+          "stats": [
+            {
+              "value": "20+",
+              "label": "Years"
+            },
+            {
+              "value": "99%+",
+              "label": "On-time"
+            },
+            {
+              "value": "100MM+",
+              "label": "Packages"
+            },
+            {
+              "value": "5,000+",
+              "label": "Reviews"
+            }
+          ],
+          "points": [
+            "GTA-wide coverage",
+            "Technology-driven operations",
+            "Dedicated onboarding",
+            "Transparent reporting"
+          ]
+        },
+        "steps": {
+          "heading": "E-commerce workflow",
+          "items": [
+            {
+              "title": "Order intake and platform integration",
+              "desc": "Orders flow in from your store."
+            },
+            {
+              "title": "Inventory receiving",
+              "desc": "Stock checked in and put away."
+            },
+            {
+              "title": "Pick, pack and QA",
+              "desc": "Accurate picking with quality checks."
+            },
+            {
+              "title": "Automated sortation and linehaul",
+              "desc": "Sorted and moved to the right hub."
+            },
+            {
+              "title": "Last mile",
+              "desc": "Delivered to the customer."
+            },
+            {
+              "title": "Tracking and confirmation",
+              "desc": "Proof of delivery and notifications."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Platforms we integrate with",
+          "items": [
+            "Shopify",
+            "WooCommerce",
+            "Magento",
+            "Custom APIs"
+          ]
+        },
+        "benefits": {
+          "heading": "Measurable benefits",
+          "items": [
+            {
+              "title": "Higher conversion",
+              "desc": "Faster delivery options at checkout.",
+              "icon": "TrendingUp"
+            },
+            {
+              "title": "Fewer support tickets",
+              "desc": "Proactive tracking updates.",
+              "icon": "MessageSquareOff"
+            },
+            {
+              "title": "Lower cost per order",
+              "desc": "Optimized routes and sortation.",
+              "icon": "PiggyBank"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "mid-mile",
+      "group": "need",
+      "path": "/mid-mile-delivery-services/",
+      "icon": "Route",
+      "sort": 8,
+      "nav_title": "Mid-Mile Delivery",
+      "hero_title": "Mid-Mile Delivery Services",
+      "hero_sub": "Clearing mid-mile barriers between your warehouse, distribution centres and stores.",
+      "summary": "Warehouse to distribution centre to retail store: dedicated fleet, cross-docking and optimized routes.",
+      "meta_title": "Mid-Mile Delivery Services",
+      "meta_desc": "Warehouse to distribution centre to retail store: dedicated fleet, cross-docking and optimized routes.",
+      "sections": {
+        "types": {
+          "heading": "Mid-mile services",
+          "items": [
+            {
+              "title": "Warehouse-to-Distribution Centre",
+              "desc": "Scheduled linehaul between facilities.",
+              "icon": "Warehouse"
+            },
+            {
+              "title": "Distribution Centre-to-Retail Store",
+              "desc": "Store replenishment, including tailgate and mall delivery.",
+              "icon": "Store"
+            },
+            {
+              "title": "Inter-Facility Logistics",
+              "desc": "Move inventory between your own sites.",
+              "icon": "ArrowLeftRight"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is mid-mile delivery?",
+          "body": [
+            "Mid-mile covers the movement of goods between warehouses, distribution centres and stores — after the first mile and before the last.",
+            "We offer LTL, tailgate and mall delivery with a dedicated, flexible fleet."
+          ]
+        },
+        "features": {
+          "heading": "Key features",
+          "items": [
+            {
+              "title": "Dedicated Fleet Management",
+              "desc": "Vehicles and drivers allocated to you.",
+              "icon": "Truck"
+            },
+            {
+              "title": "Cross-Docking & Consolidation",
+              "desc": "Fewer touches, faster flow.",
+              "icon": "Combine"
+            },
+            {
+              "title": "Optimized Routes",
+              "desc": "Lower mileage and cost.",
+              "icon": "Route"
+            },
+            {
+              "title": "Real-Time Visibility",
+              "desc": "Track every load.",
+              "icon": "Eye"
+            },
+            {
+              "title": "Scalability",
+              "desc": "Add capacity during peaks.",
+              "icon": "Scaling"
+            },
+            {
+              "title": "Secure Handling and Compliance",
+              "desc": "Compliant, audited processes.",
+              "icon": "ShieldCheck"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why trust us",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Deliveries"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "500K+",
+              "label": "Route miles"
+            }
+          ],
+          "points": [
+            "20+ years of experience",
+            "10+ Ontario sites",
+            "Cube vans to tractor-trailers",
+            "Transparent pricing",
+            "Dedicated account managers",
+            "Technology-driven tracking",
+            "Safety-first culture",
+            "Proven peak-season performance"
+          ]
+        },
+        "steps": {
+          "heading": "Process",
+          "items": [
+            {
+              "title": "Inbound processing",
+              "desc": "Freight received and verified."
+            },
+            {
+              "title": "Automated sortation",
+              "desc": "Sorted by destination."
+            },
+            {
+              "title": "Quality control and dispatch prep",
+              "desc": "Checked and staged for loading."
+            },
+            {
+              "title": "Load planning and transport",
+              "desc": "Optimized loads on scheduled routes."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Who we serve",
+          "items": [
+            "Retailers",
+            "Manufacturers",
+            "3PLs",
+            "Distributors"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Lower freight cost",
+              "desc": "Consolidation and route optimization.",
+              "icon": "PiggyBank"
+            },
+            {
+              "title": "Reliable replenishment",
+              "desc": "Stores stay stocked.",
+              "icon": "PackageCheck"
+            },
+            {
+              "title": "Full visibility",
+              "desc": "Know where every pallet is.",
+              "icon": "Eye"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "white-glove",
+      "group": "need",
+      "path": "/white-glove-delivery-services/",
+      "icon": "Sparkles",
+      "sort": 9,
+      "nav_title": "White-Glove Services",
+      "hero_title": "White Glove Delivery Services",
+      "hero_sub": "Premium handling from pick-up to placement, assembly and cleanup.",
+      "summary": "Premium white-glove delivery: inside placement, assembly, crating, installation and debris removal.",
+      "meta_title": "White Glove Delivery Services",
+      "meta_desc": "Premium white-glove delivery: inside placement, assembly, crating, installation and debris removal.",
+      "sections": {
+        "types": {
+          "heading": "White glove offerings",
+          "items": [
+            {
+              "title": "Fragile Items",
+              "desc": "Art, glass, antiques and electronics.",
+              "icon": "Wine"
+            },
+            {
+              "title": "High-Value Goods",
+              "desc": "Secure, trackable transport.",
+              "icon": "Gem"
+            },
+            {
+              "title": "Specialty Items",
+              "desc": "Mattresses, furniture and oversized goods.",
+              "icon": "Armchair"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What is white glove delivery?",
+          "body": [
+            "White glove delivery goes beyond the doorstep. Our team brings your item inside, places it in the room of choice, assembles it and removes the packaging.",
+            "What’s included: inside delivery and placement, assembly and installation, custom packing and crating, and debris removal."
+          ]
+        },
+        "features": {
+          "heading": "Top features",
+          "items": [
+            {
+              "title": "Flexible scheduling",
+              "desc": "Appointment windows that suit you.",
+              "icon": "CalendarClock"
+            },
+            {
+              "title": "Inside delivery and placement",
+              "desc": "Door-to-room service.",
+              "icon": "DoorOpen"
+            },
+            {
+              "title": "Custom packing and crating",
+              "desc": "Protection tailored to the item.",
+              "icon": "Box"
+            },
+            {
+              "title": "Expert handling",
+              "desc": "Trained two-person crews.",
+              "icon": "Hand"
+            },
+            {
+              "title": "End-to-end solutions",
+              "desc": "One partner from pick-up to cleanup.",
+              "icon": "Workflow"
+            },
+            {
+              "title": "Secure and trackable",
+              "desc": "Tracking and proof of delivery.",
+              "icon": "ShieldCheck"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Why onpace",
+          "stats": [
+            {
+              "value": "20",
+              "label": "Years of experience"
+            },
+            {
+              "value": "5,000+",
+              "label": "Reviews"
+            },
+            {
+              "value": "100M",
+              "label": "Package goal"
+            },
+            {
+              "value": "10+",
+              "label": "Ontario sites"
+            }
+          ],
+          "points": [
+            "Expert assembly",
+            "Flexible scheduling",
+            "Care with sensitive products",
+            "Aligned with your brand values"
+          ]
+        },
+        "steps": {
+          "heading": "Our process",
+          "items": [
+            {
+              "title": "Planning",
+              "desc": "We assess the item, access and timing."
+            },
+            {
+              "title": "Packing/crating",
+              "desc": "Protective packing as required."
+            },
+            {
+              "title": "Pickup and transport",
+              "desc": "Secure transport by trained crews."
+            },
+            {
+              "title": "Door-to-room delivery",
+              "desc": "Placed where you want it."
+            },
+            {
+              "title": "Assembly and installation",
+              "desc": "Ready to use on arrival."
+            },
+            {
+              "title": "Debris removal and cleanup",
+              "desc": "Packaging taken away."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Who uses white glove",
+          "items": [
+            "Furniture retailers",
+            "Mattress brands",
+            "Art and antiques",
+            "Medical equipment"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Premium experience",
+              "desc": "Reflects well on your brand.",
+              "icon": "Crown"
+            },
+            {
+              "title": "Fewer damage claims",
+              "desc": "Trained handling reduces risk.",
+              "icon": "ShieldCheck"
+            },
+            {
+              "title": "Less hassle",
+              "desc": "Customers do not lift a finger.",
+              "icon": "ThumbsUp"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "warehousing",
+      "group": "need",
+      "path": "/warehousing-distribution-services/",
+      "icon": "Warehouse",
+      "sort": 10,
+      "nav_title": "Warehousing and Distribution",
+      "hero_title": "Warehousing & Distribution Services",
+      "hero_sub": "Scalable 3PL warehousing and distribution built around your inventory.",
+      "summary": "Flexible 3PL warehousing, inventory management, cross-docking and pick, pack and ship in Ontario.",
+      "meta_title": "Warehousing & Distribution Services",
+      "meta_desc": "Flexible 3PL warehousing, inventory management, cross-docking and pick, pack and ship in Ontario.",
+      "sections": {
+        "types": {
+          "heading": "Services",
+          "items": [
+            {
+              "title": "Package Distribution",
+              "desc": "Regional distribution to customers and stores.",
+              "icon": "Send"
+            },
+            {
+              "title": "3PL Logistics",
+              "desc": "Outsourced logistics management.",
+              "icon": "Handshake"
+            },
+            {
+              "title": "Warehousing",
+              "desc": "Secure, climate-controlled storage.",
+              "icon": "Warehouse"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "Why smart brands choose us",
+          "body": [
+            "Our warehousing network integrates storage, fulfilment and delivery under one roof so inventory never has to change hands between providers.",
+            "Brands report up to 30% cost reduction and 98% on-time shipment performance."
+          ]
+        },
+        "features": {
+          "heading": "Key features",
+          "items": [
+            {
+              "title": "Cross-Docking",
+              "desc": "Move freight without storing it.",
+              "icon": "Combine"
+            },
+            {
+              "title": "Inventory Management System (WMS)",
+              "desc": "Real-time stock visibility.",
+              "icon": "Database"
+            },
+            {
+              "title": "Pick/Pack/Ship",
+              "desc": "Accurate same-day fulfilment.",
+              "icon": "PackageCheck"
+            },
+            {
+              "title": "Flexible Storage",
+              "desc": "Pallet, shelf or bin; short or long term.",
+              "icon": "Layers"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Results that matter",
+          "stats": [
+            {
+              "value": "30%",
+              "label": "Cost reduction"
+            },
+            {
+              "value": "98%",
+              "label": "On-time shipment"
+            },
+            {
+              "value": "20+",
+              "label": "Years"
+            },
+            {
+              "value": "10+",
+              "label": "Ontario sites"
+            }
+          ],
+          "points": [
+            "Advanced technology",
+            "Transparent pricing",
+            "Supply-chain experts",
+            "Flexible contract terms"
+          ]
+        },
+        "steps": {
+          "heading": "Process",
+          "items": [
+            {
+              "title": "Inbound receiving",
+              "desc": "Goods received, counted and inspected."
+            },
+            {
+              "title": "Secure, climate-controlled storage",
+              "desc": "Stored in WMS-tracked locations."
+            },
+            {
+              "title": "Order processing",
+              "desc": "Orders picked, packed and checked."
+            },
+            {
+              "title": "Outbound distribution",
+              "desc": "Shipped by our network or your carrier."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Who we serve",
+          "items": [
+            "E-commerce brands",
+            "Manufacturers",
+            "Retailers",
+            "Importers"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Lower overhead",
+              "desc": "No lease or staffing commitments.",
+              "icon": "PiggyBank"
+            },
+            {
+              "title": "Faster fulfilment",
+              "desc": "Close to Ontario customers.",
+              "icon": "Gauge"
+            },
+            {
+              "title": "Scalable space",
+              "desc": "Grow or shrink on demand.",
+              "icon": "Scaling"
+            },
+            {
+              "title": "Technology-led",
+              "desc": "Live inventory and reporting.",
+              "icon": "Cpu"
+            },
+            {
+              "title": "Single provider",
+              "desc": "Storage through delivery.",
+              "icon": "Link"
+            },
+            {
+              "title": "Accuracy",
+              "desc": "98% on-time shipping.",
+              "icon": "BadgeCheck"
+            }
+          ]
+        },
+        "coverage": null
+      }
+    },
+    {
+      "slug": "flowers",
+      "group": "landing",
+      "path": "/flower-delivery-toronto/",
+      "icon": "Flower2",
+      "sort": 11,
+      "nav_title": "Flower Delivery Toronto",
+      "hero_title": "Flower Delivery Toronto — Same-Day Delivery for Florists",
+      "hero_sub": "Flower delivery, not floristry. You create the arrangement — we get it there fresh, on time and tracked.",
+      "summary": "Same-day flower delivery in Toronto and the GTA for florists, gifting companies and online flower shops.",
+      "meta_title": "Flower Delivery Toronto — Same-Day Delivery for Florists",
+      "meta_desc": "Same-day flower delivery in Toronto and the GTA for florists, gifting companies and online flower shops.",
+      "sections": {
+        "types": {
+          "heading": "Who we deliver for",
+          "items": [
+            {
+              "title": "Florists",
+              "desc": "Studio pick-up and scheduled-window delivery.",
+              "icon": "Flower2"
+            },
+            {
+              "title": "Corporate gifting",
+              "desc": "Branded gifts delivered across offices.",
+              "icon": "Gift"
+            },
+            {
+              "title": "Gift boxes & subscriptions",
+              "desc": "Recurring routes for subscription brands.",
+              "icon": "Package"
+            },
+            {
+              "title": "Online shops",
+              "desc": "Integrated order intake and tracking.",
+              "icon": "ShoppingBag"
+            },
+            {
+              "title": "Event & wedding florists",
+              "desc": "Time-critical event delivery.",
+              "icon": "PartyPopper"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What onpace does — and does not do",
+          "body": [
+            "We provide same-day flower delivery for florists and flower businesses across Toronto and the GTA. Our drivers are trained to handle delicate arrangements."
+          ]
+        },
+        "features": {
+          "heading": "Why florists partner with us",
+          "items": [
+            {
+              "title": "Careful handling",
+              "desc": "Upright, protected transport for delicate arrangements.",
+              "icon": "HeartHandshake"
+            },
+            {
+              "title": "Same-day capacity",
+              "desc": "Peak-day readiness for Valentine’s and Mother’s Day.",
+              "icon": "Zap"
+            },
+            {
+              "title": "Live tracking",
+              "desc": "Your customers always know where their flowers are.",
+              "icon": "Navigation"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Differentiators",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Packages delivered"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "10+",
+              "label": "Ontario sites"
+            }
+          ],
+          "points": [
+            "Vetted, uniformed drivers",
+            "Scheduled-window delivery",
+            "Real-time support",
+            "Peak-season scalability"
+          ]
+        },
+        "steps": {
+          "heading": "How it works",
+          "items": [
+            {
+              "title": "Setup and onboarding",
+              "desc": "Create your partner account."
+            },
+            {
+              "title": "Submit orders",
+              "desc": "Online, by integration or by phone."
+            },
+            {
+              "title": "Studio pickup",
+              "desc": "Drivers collect from your studio."
+            },
+            {
+              "title": "Live tracking",
+              "desc": "Follow every delivery."
+            },
+            {
+              "title": "Delivery and confirmation",
+              "desc": "Proof of delivery captured."
+            },
+            {
+              "title": "Real-time support",
+              "desc": "Dispatch on hand for exceptions."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Service areas",
+          "items": [
+            "Toronto (416)",
+            "Mississauga / Brampton (905 West)",
+            "West GTA",
+            "North GTA",
+            "East GTA",
+            "Hamilton corridor"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "Fresher arrivals",
+              "desc": "Shorter transit time.",
+              "icon": "Leaf"
+            },
+            {
+              "title": "Fewer complaints",
+              "desc": "Tracked, on-time delivery.",
+              "icon": "Smile"
+            },
+            {
+              "title": "Scale for peaks",
+              "desc": "Extra drivers when you need them.",
+              "icon": "TrendingUp"
+            }
+          ]
+        },
+        "coverage": {
+          "does": [
+            "Pick up finished arrangements from your studio",
+            "Deliver same day in scheduled windows",
+            "Provide live tracking and proof of delivery",
+            "Handle delicate items carefully"
+          ],
+          "doesNot": [
+            "Design or create arrangements",
+            "Sell flowers or take consumer orders",
+            "Source stems or supplies"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "trees",
+      "group": "landing",
+      "path": "/christmas-tree-delivery-toronto/",
+      "icon": "TreePine",
+      "sort": 12,
+      "nav_title": "Christmas Tree Delivery Toronto",
+      "hero_title": "Christmas Tree Delivery Toronto",
+      "hero_sub": "Seasonal delivery for tree farms, lots, garden centres and online sellers — scheduled windows, proof of delivery.",
+      "summary": "Seasonal Christmas tree delivery for farms, lots, garden centres and online sellers across Toronto and the GTA.",
+      "meta_title": "Christmas Tree Delivery Toronto",
+      "meta_desc": "Seasonal Christmas tree delivery for farms, lots, garden centres and online sellers across Toronto and the GTA.",
+      "sections": {
+        "types": {
+          "heading": "Who we deliver for",
+          "items": [
+            {
+              "title": "Tree farms",
+              "desc": "Direct-to-customer delivery from the farm.",
+              "icon": "TreePine"
+            },
+            {
+              "title": "Tree lots",
+              "desc": "Pop-up lots with delivery add-ons.",
+              "icon": "Store"
+            },
+            {
+              "title": "Garden centres",
+              "desc": "Extend your reach beyond the parking lot.",
+              "icon": "Flower"
+            },
+            {
+              "title": "Online sellers",
+              "desc": "Integrated order submission and tracking.",
+              "icon": "ShoppingBag"
+            },
+            {
+              "title": "Corporate / commercial",
+              "desc": "Offices, condos and commercial buildings.",
+              "icon": "Building2"
+            }
+          ]
+        },
+        "explainer": {
+          "title": "What onpace handles — and what we do not",
+          "body": [
+            "We handle pick-up, transport and delivery of trees you have sold, including same-day options during the season."
+          ]
+        },
+        "features": {
+          "heading": "Why retailers partner with us",
+          "items": [
+            {
+              "title": "Peak-season capacity",
+              "desc": "Extra vehicles for December.",
+              "icon": "Truck"
+            },
+            {
+              "title": "Scheduled windows",
+              "desc": "Customers choose when to be home.",
+              "icon": "CalendarClock"
+            },
+            {
+              "title": "Exception management",
+              "desc": "Missed delivery? We reschedule fast.",
+              "icon": "LifeBuoy"
+            }
+          ]
+        },
+        "why_stats": {
+          "heading": "Trusted seasonal delivery",
+          "stats": [
+            {
+              "value": "100M+",
+              "label": "Packages delivered"
+            },
+            {
+              "value": "99.8%",
+              "label": "On-time performance"
+            },
+            {
+              "value": "20+",
+              "label": "Years of excellence"
+            },
+            {
+              "value": "10+",
+              "label": "Ontario sites"
+            }
+          ],
+          "points": [
+            "Bulky-item experience",
+            "Vetted drivers",
+            "Live tracking",
+            "Proof of delivery"
+          ]
+        },
+        "steps": {
+          "heading": "How it works",
+          "items": [
+            {
+              "title": "Partner account setup",
+              "desc": "We onboard you in a day."
+            },
+            {
+              "title": "Order submission",
+              "desc": "Submit orders online or via integration."
+            },
+            {
+              "title": "Pickup",
+              "desc": "Drivers collect from your lot or farm."
+            },
+            {
+              "title": "Scheduled-window delivery",
+              "desc": "Delivered in the customer’s chosen window."
+            },
+            {
+              "title": "Proof of delivery",
+              "desc": "Photo or signature captured."
+            },
+            {
+              "title": "Exception management",
+              "desc": "Issues handled proactively."
+            }
+          ]
+        },
+        "industries": {
+          "heading": "Coverage",
+          "items": [
+            "Toronto (416)",
+            "Mississauga / Brampton (905 West)",
+            "West GTA",
+            "North GTA",
+            "East GTA",
+            "Hamilton corridor"
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits",
+          "items": [
+            {
+              "title": "More sales",
+              "desc": "Offer delivery at checkout.",
+              "icon": "TrendingUp"
+            },
+            {
+              "title": "No fleet needed",
+              "desc": "Skip seasonal hiring.",
+              "icon": "Users"
+            },
+            {
+              "title": "Happy customers",
+              "desc": "Trees arrive on time.",
+              "icon": "Smile"
+            }
+          ]
+        },
+        "coverage": {
+          "does": [
+            "Pick up bagged or netted trees",
+            "Deliver in scheduled windows",
+            "Provide proof of delivery",
+            "Manage delivery exceptions"
+          ],
+          "doesNot": [
+            "Sell or source trees",
+            "Set up or decorate trees",
+            "Remove old trees"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+[
+  {
+    "slug": "data-security",
+    "title": "Data and Security",
+    "meta": "onpace data and security policy: hosting, backup, access management, encryption, incident response and compliance.",
+    "intro": "This policy explains how onpace protects the data entrusted to us by customers, partners and employees.",
+    "note": null,
+    "sections": [
+      {
+        "id": "purpose",
+        "title": "Purpose",
+        "body": [
+          "To define how onpace safeguards the confidentiality, integrity and availability of customer and company data."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Scope",
+        "body": [
+          "This policy applies to all employees, contractors, systems and third parties that handle onpace data, including our transport management and customer portals."
+        ]
+      },
+      {
+        "id": "hosting-and-storage",
+        "title": "Hosting and Storage",
+        "body": [
+          "Production systems are hosted with reputable cloud providers in Canadian data centres. Data is segregated by customer and stored with industry-standard protections."
+        ]
+      },
+      {
+        "id": "backup-and-monitoring",
+        "title": "Backup and Monitoring",
+        "body": [
+          "Systems are backed up on a regular schedule and monitored continuously for availability, performance and suspicious activity."
+        ]
+      },
+      {
+        "id": "failover-and-disaster-recovery",
+        "title": "Failover and Disaster Recovery",
+        "body": [
+          "We maintain failover arrangements and a documented disaster recovery plan that is tested periodically to meet defined recovery time and recovery point objectives."
+        ]
+      },
+      {
+        "id": "access-management",
+        "title": "Access Management",
+        "body": [
+          "Access is granted on a least-privilege, need-to-know basis, reviewed regularly and removed promptly when roles change."
+        ]
+      },
+      {
+        "id": "secure-software-development",
+        "title": "Secure Software Development",
+        "body": [
+          "Our development lifecycle includes code review, dependency scanning and testing before changes are released to production."
+        ]
+      },
+      {
+        "id": "encryption",
+        "title": "Encryption",
+        "body": [
+          "Data is encrypted in transit using TLS and at rest using strong, industry-accepted algorithms."
+        ]
+      },
+      {
+        "id": "authentication-and-access-controls",
+        "title": "Authentication and Access Controls",
+        "body": [
+          "Multi-factor authentication is used for administrative access, and customer portal sessions use secure, expiring credentials."
+        ]
+      },
+      {
+        "id": "employee-training",
+        "title": "Employee Training",
+        "body": [
+          "All staff complete security and privacy awareness training on hire and annually thereafter."
+        ]
+      },
+      {
+        "id": "third-party-sharing",
+        "title": "Third-Party Sharing",
+        "body": [
+          "Data is shared only with vetted partners that need it to deliver our services, under contractual confidentiality and security obligations."
+        ]
+      },
+      {
+        "id": "retention-and-deletion",
+        "title": "Retention and Deletion",
+        "body": [
+          "Data is retained only as long as needed for service delivery, legal and audit requirements, and then securely deleted."
+        ]
+      },
+      {
+        "id": "incident-response-and-breach-notification",
+        "title": "Incident Response and Breach Notification",
+        "body": [
+          "We maintain an incident response plan. If a breach affects personal information, we will notify affected parties and regulators as required by law."
+        ]
+      },
+      {
+        "id": "compliance-and-review",
+        "title": "Compliance and Review",
+        "body": [
+          "This policy is reviewed at least annually and updated to reflect legal, technological and operational changes."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "body": [
+          "Questions about this policy can be sent to the onpace team at hello@onpace.example or +1-905-555-0142."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "aoda",
+    "title": "AODA Multi-year Accessibility Plan & Policy",
+    "meta": "onpace multi-year accessibility plan and policy under the Accessibility for Ontarians with Disabilities Act (AODA).",
+    "intro": "onpace is committed to providing accessible services and workplaces in line with the Accessibility for Ontarians with Disabilities Act, 2005 (AODA).",
+    "note": null,
+    "sections": [
+      {
+        "id": "statement-of-commitment",
+        "title": "Statement of Commitment",
+        "body": [
+          "onpace is committed to treating all people in a way that allows them to maintain their dignity and independence. We believe in integration and equal opportunity, and we will meet the needs of people with disabilities in a timely manner."
+        ]
+      },
+      {
+        "id": "definitions",
+        "title": "Definitions",
+        "body": [
+          "Terms used in this plan follow the AODA and its Integrated Accessibility Standards Regulation (IASR)."
+        ],
+        "bullets": [
+          "Disability: as defined in the Ontario Human Rights Code and the AODA",
+          "Assistive device: a tool, technology or other mechanism that enables a person to do everyday tasks",
+          "Service animal: an animal that is readily identifiable or supported by documentation as needed for disability reasons",
+          "Support person: a person who accompanies a person with a disability to help with communication, mobility, personal care or access to goods and services"
+        ]
+      },
+      {
+        "id": "meeting-the-requirements",
+        "title": "Meeting the Requirements",
+        "body": [
+          "We meet the AODA requirements through the following measures."
+        ],
+        "subs": [
+          {
+            "title": "Training",
+            "body": "All employees, volunteers and anyone who develops our policies receive accessibility training appropriate to their duties."
+          },
+          {
+            "title": "Best Practices",
+            "body": "We review our practices regularly and adopt recognized accessibility best practices."
+          },
+          {
+            "title": "Procurement",
+            "body": "Where practicable, we consider accessibility when procuring or acquiring goods, services or facilities."
+          }
+        ]
+      },
+      {
+        "id": "customer-service-policy",
+        "title": "Customer Service Policy",
+        "subs": [
+          {
+            "title": "Providing services to people with disabilities",
+            "body": "We will provide goods and services in a manner that respects the dignity and independence of people with disabilities."
+          },
+          {
+            "title": "Communication",
+            "body": "We communicate with people with disabilities in ways that take their disability into account."
+          },
+          {
+            "title": "Telephone services",
+            "body": "We train staff to communicate clearly and offer alternatives such as email or in-person service on request."
+          },
+          {
+            "title": "Assistive devices",
+            "body": "People may use their own assistive devices to access our goods and services."
+          },
+          {
+            "title": "Service animals",
+            "body": "Service animals are welcome in the areas of our premises that are open to the public."
+          },
+          {
+            "title": "Support persons",
+            "body": "A person with a disability may be accompanied by a support person in all areas open to the public."
+          },
+          {
+            "title": "Notice of temporary disruption",
+            "body": "We will give notice of any planned or unexpected disruption to services used by people with disabilities, including the reason, expected duration and alternatives."
+          },
+          {
+            "title": "Training for staff",
+            "body": "Staff and anyone dealing with the public on our behalf are trained on this policy and on serving people with disabilities."
+          },
+          {
+            "title": "Feedback process",
+            "body": "Feedback can be provided by phone, email or the Contact Us page. We will respond within a reasonable timeframe and take action where appropriate."
+          }
+        ]
+      },
+      {
+        "id": "employment-policy",
+        "title": "Employment Policy",
+        "subs": [
+          {
+            "title": "Recruitment",
+            "body": "We notify employees and the public about the availability of accommodation in recruitment processes."
+          },
+          {
+            "title": "Accessible formats and communication supports",
+            "body": "We provide, on request, workplace information in accessible formats."
+          },
+          {
+            "title": "Workplace emergency response information",
+            "body": "Individualized emergency response information is provided to employees with disabilities where needed."
+          },
+          {
+            "title": "Documented individual accommodation plans",
+            "body": "We develop written individual accommodation plans on request."
+          },
+          {
+            "title": "Return to work",
+            "body": "We maintain a return-to-work process for employees absent due to a disability."
+          },
+          {
+            "title": "Performance management",
+            "body": "Accessibility needs and accommodation plans are considered in performance management."
+          },
+          {
+            "title": "Job-description review",
+            "body": "Job descriptions are reviewed so that accessibility needs are considered in career development and redeployment."
+          },
+          {
+            "title": "Accommodation request",
+            "body": "Employees may request accommodation from HR at 289-555-0143."
+          }
+        ]
+      },
+      {
+        "id": "information-and-communications-policy",
+        "title": "Information & Communications Policy",
+        "subs": [
+          {
+            "title": "Alternate formats",
+            "body": "On request we provide information in accessible formats or with communication supports in a timely manner."
+          },
+          {
+            "title": "Websites",
+            "body": "Our website is being developed to conform to WCAG 2.0 Level AA, and this prototype targets WCAG AA."
+          },
+          {
+            "title": "Feedback",
+            "body": "We make our feedback processes accessible by providing or arranging accessible formats and communication supports on request."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "privacy",
+    "title": "Privacy Policy",
+    "meta": "How onpace collects, uses and protects personal information.",
+    "intro": "This policy explains what personal information onpace collects through this website, why we collect it and the choices you have.",
+    "note": "Demo content, not legal advice. This is original placeholder copy for the prototype, to be replaced with an approved policy.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "Scope",
+        "body": [
+          "This policy covers personal information collected through the onpace website, including quote, contact, feedback and freight request forms and the customer portal demo."
+        ]
+      },
+      {
+        "id": "information-we-collect",
+        "title": "Information we collect",
+        "body": [
+          "We collect information you give us, such as your name, email address, phone number, organization and shipment details, and limited technical data such as IP address, browser type and pages visited."
+        ]
+      },
+      {
+        "id": "how-we-use-it",
+        "title": "How we use information",
+        "body": [
+          "We use your information to respond to requests, prepare quotes, provide and improve our services, keep the website secure and meet legal obligations."
+        ],
+        "bullets": [
+          "Replying to quote, contact and freight requests",
+          "Providing shipment tracking and customer account features",
+          "Detecting spam and abuse, for example with form limits",
+          "Understanding how the site is used so we can improve it"
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies and local storage",
+        "body": [
+          "This site uses essential storage only: to remember your theme choice, your cookie preference and, if you sign in, your session. We do not set analytics or advertising cookies."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "Sharing",
+        "body": [
+          "We share information only with service providers who help us run the site and deliver shipments, and only as needed for those purposes. We do not sell personal information."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "Retention",
+        "body": [
+          "We keep form submissions only as long as needed to respond and to meet business and legal requirements, then delete or anonymize them."
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Your rights",
+        "body": [
+          "You may ask to see, correct or delete the personal information we hold about you, and you may withdraw consent at any time, subject to legal and contractual limits. Canadian privacy law, including PIPEDA, gives you these rights."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "Security",
+        "body": [
+          "We protect information with access controls, encryption in transit and staff training. See our Data and Security page for more detail."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "body": [
+          "Questions about privacy can be sent through the Contact Us page or to hello@onpace.example."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "terms",
+    "title": "Terms & Condition",
+    "meta": "Terms and conditions for using the onpace website and services.",
+    "intro": "These terms govern your use of the onpace website. Shipment services are provided under separate service agreements.",
+    "note": "Demo content, not legal advice. This is original placeholder copy for the prototype, to be replaced with an approved policy.",
+    "sections": [
+      {
+        "id": "acceptance",
+        "title": "Acceptance of terms",
+        "body": [
+          "By using this website you agree to these terms. If you do not agree, please do not use the site."
+        ]
+      },
+      {
+        "id": "use-of-the-website",
+        "title": "Use of the website",
+        "body": [
+          "The content of this site is provided for general information about onpace services. You agree not to misuse the site, attempt to disrupt it, or submit false or misleading information."
+        ]
+      },
+      {
+        "id": "quotes-and-bookings",
+        "title": "Quotes and bookings",
+        "body": [
+          "Quotes are estimates based on the information you provide and may change if shipment details differ. A booking is confirmed only when onpace confirms it to you directly."
+        ]
+      },
+      {
+        "id": "tracking-information",
+        "title": "Tracking information",
+        "body": [
+          "Tracking and delivery estimates are provided in good faith and can change because of traffic, weather and other conditions outside our control. The tracking and account pages in this prototype show demo data only."
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "title": "Intellectual property",
+        "body": [
+          "The text, design and brand elements on this site belong to onpace or its licensors. You may view and print pages for your own use, but you may not copy or reuse them commercially without permission."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "Limitation of liability",
+        "body": [
+          "To the extent permitted by law, onpace is not liable for indirect or consequential losses arising from the use of this website. Liability for shipments is governed by the applicable service agreement."
+        ]
+      },
+      {
+        "id": "governing-law",
+        "title": "Governing law",
+        "body": [
+          "These terms are governed by the laws of the Province of Ontario and the federal laws of Canada that apply there."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes to these terms",
+        "body": [
+          "We may update these terms from time to time. The date of the latest update will appear on this page, and continued use of the site means you accept the changes."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "body": [
+          "Questions about these terms can be sent through the Contact Us page."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "corporate-responsibility",
+    "title": "Corporate Responsibility",
+    "meta": "Supplier diversity, Modern Slavery Act transparency, diversity and inclusion, ethics and code of conduct at onpace.",
+    "intro": "How we do business: responsibly, inclusively and transparently.",
+    "note": null,
+    "sections": [
+      {
+        "id": "supplier-diversity",
+        "title": "Supplier Diversity",
+        "body": [
+          "onpace supports supplier diversity and works with certified diverse suppliers where we can (illustrative prototype copy).",
+          "We invite small, local and diverse-owned businesses to supply goods and services to onpace, and we review our purchasing each year to widen the range of suppliers we work with."
+        ]
+      },
+      {
+        "id": "modern-slavery-act",
+        "title": "Modern Slavery Act",
+        "body": [
+          "We are committed to transparency and to preventing forced and child labour in our operations and supply chains.",
+          "Our annual transparency report sets out the steps we take to assess and reduce risk in our operations and supply chains."
+        ],
+        "downloads": [
+          {
+            "label": "View Report",
+            "file": "onpace-modern-slavery-report.pdf"
+          }
+        ]
+      },
+      {
+        "id": "diversity-inclusion",
+        "title": "Diversity & Inclusion",
+        "body": [
+          "We welcome people of every background and aim for a workplace where everyone can contribute and progress.",
+          "Hiring, training and promotion decisions are based on skills and potential, and we make reasonable accommodations so every team member can do their best work."
+        ]
+      },
+      {
+        "id": "ethics-compliance",
+        "title": "Ethics & Compliance",
+        "body": [
+          "We comply with all applicable laws and regulations and expect the same of our partners.",
+          "Concerns can be raised confidentially with HR or any manager, and we do not tolerate retaliation against anyone who speaks up in good faith."
+        ]
+      },
+      {
+        "id": "code-of-conduct",
+        "title": "Code of Conduct",
+        "subs": [
+          {
+            "title": "Integrity and Transparency",
+            "body": "We are honest in our dealings and open about our performance."
+          },
+          {
+            "title": "Accountability",
+            "body": "We take ownership of our commitments and our mistakes."
+          },
+          {
+            "title": "Respect",
+            "body": "We treat colleagues, customers and partners with dignity."
+          }
+        ],
+        "downloads": [
+          {
+            "label": "Download Code of Conduct",
+            "file": "onpace-code-of-conduct.pdf"
+          }
+        ]
+      }
+    ]
+  }
+]

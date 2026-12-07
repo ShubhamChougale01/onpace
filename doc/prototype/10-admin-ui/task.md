@@ -1,0 +1,14 @@
+# 10 Admin UI — Tasks
+- [x] `GET /admin/submissions?type=` with pagination
+- [x] `PATCH /admin/submissions/{type}/{id}` status
+- [x] CSV export endpoint
+- [x] `POST/PUT/DELETE /admin/blog`
+- [x] `POST/PUT/DELETE /admin/jobs`
+- [x] Admin layout, nav, logout
+- [x] Admin login page
+- [x] Submissions list with type tabs + detail drawer
+- [x] Blog list + editor (markdown, status draft/published)
+- [x] Jobs list + form (open/closed toggle)
+- [x] Confirm dialogs for deletes
+- [x] pytest: 401/403 matrix, CRUD
+- [x] Playwright: login → view quote → publish post
